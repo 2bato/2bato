@@ -1,8 +1,6 @@
-# Andrew Fan
+# 2bato
 
 I’m a software engineer in Vancouver. I work on distributed systems, data infrastructure, and applied AI. Outside work, I compete in powerlifting.
-
-[andrew.fan](https://andrew.fan/) · [LinkedIn](https://www.linkedin.com/in/andrewqfan/)
 
 ## Projects and writing
 
